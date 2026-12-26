@@ -1,0 +1,30 @@
+{
+  "As taken": {
+    "one_look": 0.9120234604105572,
+    "two_looks": 0.9090909090909091
+  },
+  "Dark (half the light)": {
+    "one_look": 0.8973607038123167,
+    "two_looks": 0.8914956011730205
+  },
+  "Too bright (50% more light)": {
+    "one_look": 0.8973607038123167,
+    "two_looks": 0.8797653958944281
+  },
+  "Blurred": {
+    "one_look": 0.8944281524926686,
+    "two_looks": 0.8680351906158358
+  },
+  "Item far away": {
+    "one_look": 0.7888563049853372,
+    "two_looks": 0.8680351906158358
+  },
+  "Turned by 20 degrees": {
+    "one_look": 0.8768328445747801,
+    "two_looks": 0.873900293255132
+  },
+  "Turned by 90 degrees": {
+    "one_look": 0.3841642228739003,
+    "two_looks": 0.41055718475073316
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+data_unfinished/
+quick_run/
